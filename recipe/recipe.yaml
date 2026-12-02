@@ -2,8 +2,8 @@
 schema_version: 1
 
 context:
-  version: "50.0.2"
-  build_number: 1
+  version: "51.0.0"
+  build_number: 0
 
 recipe:
   name: cryptography-split
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://github.com/pyca/cryptography/archive/refs/tags/${{ version }}.tar.gz
-  sha256: dea608ac97229edf31dcf976e158182a4aa4f76dda40b4a9ffca84bdcb98d173
+  sha256: edbe6480bd2e642efbf6890a5f4bb416fd6cb2f425daa8d954463d2868754393
 
 build:
   number: ${{ build_number }}
